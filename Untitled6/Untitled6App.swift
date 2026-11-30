@@ -9,6 +9,8 @@ import SwiftUI
 
 @main
 struct Untitled6App: App {
+    @UIApplicationDelegateAdaptor(RollmarkAppDelegate.self) private var appDelegate
+
     var body: some Scene {
         WindowGroup {
             RollsView()

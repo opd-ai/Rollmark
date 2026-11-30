@@ -1,8 +1,50 @@
-# Milq metadata (conversation history, project settings, etc.)
+# Milq project metadata
 .milq_meta/
 
-# Build artifacts
-*_build/
-
-# macOS
+# macOS and Finder
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode build products and per-user state
+DerivedData/
+build/
+Build/
+*.xcuserstate
+**/xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager build products
+.build/
+.swiftpm/
+
+# Signing certificates, profiles, keys, and generated release artifacts
+*.p12
+*.pfx
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.pem
+*.key
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+Untitled6/ENCRYPTED_KEYS.plist
+
+# Local environment files and API credentials
+.env
+.env.*
+*.env
+*secrets*.plist
+*api*key*.plist
+
+# Fastlane generated files
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
